@@ -269,6 +269,12 @@
   "street",
   "photon"
  ],
+ "Alser Straße 17, 1080, Wien": [
+  48.2144266,
+  16.3527903,
+  "street",
+  "photon"
+ ],
  "Altbachweg 3, 3464 Hausleiten, 3464, Hausleiten": [
   48.3849532,
   16.1102799,
@@ -464,6 +470,12 @@
  "Anton - von - Webern Platz 1, 1030, Wien": [
   48.2020489,
   16.3856527,
+  "street",
+  "photon"
+ ],
+ "Anton Hermannstraße 32, 2513, Möllersdorf, Traiskirchen": [
+  48.0280682,
+  16.3036097,
   "street",
   "photon"
  ],
@@ -1679,6 +1691,12 @@
   "street",
   "photon"
  ],
+ "Emling Rübenplatz Zwischen Eferding und Alkoven Neben der B129, 4072, Emling 4072 Alkoven": [
+  48.2885182,
+  14.0608642,
+  "place",
+  "photon"
+ ],
  "Emling Rübenplatz, 4072, Emling / Alkoven": [
   48.2885182,
   14.0608642,
@@ -2693,6 +2711,12 @@
   "street",
   "photon"
  ],
+ "Hauptplatz 1, Veranstaltungszentrum Pinggau, 8243, Pinggau": [
+  47.4440145,
+  16.0652494,
+  "street",
+  "photon"
+ ],
  "Hauptplatz 12 - 14 Tiefgarage, 3430, Tulln": [
   48.3303846,
   16.0508323,
@@ -2786,6 +2810,12 @@
  "Hauptstraße - gegenüber Billa, 2651, Reichenau an der Rax": [
   47.6956159,
   15.8453909,
+  "street",
+  "photon"
+ ],
+ "Hauptstraße 1 - 2 / gegenüber Schiffstation 13, 3394, Aggsbach - Dorf": [
+  48.2926622,
+  15.4079826,
   "street",
   "photon"
  ],
@@ -3045,6 +3075,12 @@
   48.2123065,
   16.3863398,
   "place",
+  "photon"
+ ],
+ "Herta - Schweigerstraße 1, 4400, Steyr": [
+  48.057967,
+  14.4381279,
+  "street",
   "photon"
  ],
  "Herzgasse 86 - 90, 1100, Wien": [
@@ -3332,6 +3368,12 @@
  "Hütteldorfer Straße 282 / Müller - Guttenbrunn - Straße 35, 1140, Wien": [
   48.1995637,
   16.2721876,
+  "street",
+  "photon"
+ ],
+ "Hütteldorfer Straße 95, 1150, Wien": [
+  48.1989752,
+  16.3168874,
   "street",
   "photon"
  ],
@@ -5489,6 +5531,12 @@
   "street",
   "photon"
  ],
+ "Obere Hauptstraße 7, 2451, Au am Leithaberge": [
+  47.9242426,
+  16.556805,
+  "street",
+  "photon"
+ ],
  "Oberechinger Landesstraße 4, 5113, St. Georgen bei Salzburg": [
   47.9852879,
   12.8826894,
@@ -6116,6 +6164,12 @@
  "Prinz - Eugen - Straße 22, Cineplexx, 4020, Linz": [
   48.3012063,
   14.3214776,
+  "street",
+  "photon"
+ ],
+ "Prinz - Eugen - Straße 5, 3512, Mautern an der Donau": [
+  48.3895602,
+  15.5770319,
   "street",
   "photon"
  ],
@@ -6764,6 +6818,12 @@
  "Schopenhauerstraße 22 / 2, 1180, Wien, 18 Bezirk": [
   48.2239725,
   16.3449833,
+  "street",
+  "photon"
+ ],
+ "Schopenhauerstraße 25, 1180, Wien": [
+  48.2239482,
+  16.3426768,
   "street",
   "photon"
  ],

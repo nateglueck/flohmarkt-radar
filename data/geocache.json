@@ -269,6 +269,12 @@
   "street",
   "photon"
  ],
+ "Allerheiligen 54, 4320, Allerheiligen im Mühlkreis": [
+  48.3020642,
+  14.6483811,
+  "street",
+  "photon"
+ ],
  "Alser Straße 17, 1080, Wien": [
   48.2144266,
   16.3527903,
@@ -308,6 +314,18 @@
  "Alte Rheinfähre 6, 6845, Hohenems": [
   47.3645384,
   9.6661262,
+  "street",
+  "photon"
+ ],
+ "Alte Saline Hallein, Mauttorpromenade 7, 5400 Hallein, 5400, Hallein": [
+  47.6848306,
+  13.092361,
+  "street",
+  "photon"
+ ],
+ "Alte Saline, Mauttorpromenade 7, 5400, Hallein": [
+  47.6848306,
+  13.092361,
   "street",
   "photon"
  ],
@@ -404,6 +422,12 @@
  "Am Steinbühel 31, 4030, Linz": [
   48.2539225,
   14.2892965,
+  "street",
+  "photon"
+ ],
+ "Am Sägenkanal 14, 6971, HARD": [
+  47.4936254,
+  9.6913186,
   "street",
   "photon"
  ],
@@ -902,6 +926,12 @@
  "Baumgartner Höhe 1, 1140, Wien": [
   48.2084377,
   16.2797857,
+  "street",
+  "photon"
+ ],
+ "Baumgartner Höhe 1, Direktionsgebäude Stiege 2, 1140, Wien": [
+  48.206886,
+  16.2716163,
   "street",
   "photon"
  ],
@@ -1514,6 +1544,12 @@
  "Dr. Theodor Körnerstraße 2 / Ecke Leobersdorfer Straße, 2525, Günselsdorf": [
   47.9437923,
   16.2546662,
+  "street",
+  "photon"
+ ],
+ "Dreifaltigkeitsplatz 55, 3571, Gars am Kamp": [
+  48.5962911,
+  15.6589378,
   "street",
   "photon"
  ],
@@ -2936,6 +2972,12 @@
  "Hauptstraße 93a, 8786, Rottenmann": [
   47.5255509,
   14.3581629,
+  "street",
+  "photon"
+ ],
+ "Hauptstraße, 3170, Hainfeld": [
+  48.0350691,
+  15.7729254,
   "street",
   "photon"
  ],
@@ -4457,6 +4499,12 @@
   "street",
   "photon"
  ],
+ "Langefelderstraße 15, 8793, Trofaiach": [
+  47.4238919,
+  14.9975349,
+  "street",
+  "photon"
+ ],
  "Langenloiser Straße 7, 3500, Krems an der Donau": [
   48.4135517,
   15.6048609,
@@ -5264,6 +5312,12 @@
  "Morasutti - Platz, 8720, Knittelfeld": [
   47.2111472,
   14.8291287,
+  "street",
+  "photon"
+ ],
+ "Morgenstraße 1, 6890, Lustenau": [
+  47.42312,
+  9.6594291,
   "street",
   "photon"
  ],

@@ -5279,6 +5279,12 @@
   "street",
   "photon"
  ],
+ "Mommsengasse 19 Eckhaus Top 3, 1040, Wien": [
+  48.1898286,
+  16.3782137,
+  "street",
+  "photon"
+ ],
  "Mondscheingasse 1, 1070, Wien": [
   48.2017668,
   16.3514071,
@@ -7253,6 +7259,12 @@
   "street",
   "photon"
  ],
+ "Spieldorferstraße 65, 4653, Eberstalzell": [
+  48.0292936,
+  13.9859677,
+  "street",
+  "photon"
+ ],
  "Spielplatz Höhe Feldgasse 72, 3422, Hadersfeld": [
   null,
   null,
@@ -8570,6 +8582,12 @@
  "Wurstelprater, 1020, Wien": [
   48.2156085,
   16.3995769,
+  "street",
+  "photon"
+ ],
+ "Währinger Straße 138 / 9, 1180, Wien": [
+  48.2271913,
+  16.3399905,
   "street",
   "photon"
  ],

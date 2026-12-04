@@ -461,6 +461,12 @@
   "street",
   "photon"
  ],
+ "Andreas - Hofer - Straße Nr. 9, Raiffeisenhaus Lana, 39011, Lana": [
+  null,
+  null,
+  "unresolved",
+  "none"
+ ],
  "Andritzer Hauptplatz, 8045, Graz - Andritz": [
   47.1031639,
   15.4215167,
@@ -3833,6 +3839,12 @@
   "street",
   "photon"
  ],
+ "Kaiserstraße 82, 1070, Wien, Neubau": [
+  48.2053343,
+  16.3400339,
+  "street",
+  "photon"
+ ],
  "Kajetan - Sweth - Str. 1, Phil. O - Dorf Innsbruck, 6020, Innsbruck": [
   47.2714804,
   11.4441672,
@@ -6173,6 +6185,12 @@
   "street",
   "photon"
  ],
+ "Poststraße 5, 8753, Fohnsdorf": [
+  47.204995,
+  14.6775622,
+  "street",
+  "photon"
+ ],
  "Pottendorfer Str. 15–23, 2700, Wiener Neustadt": [
   47.8241028,
   16.2488461,
@@ -6242,6 +6260,12 @@
  "Puchsbaumgasse 33, 1100, Wien": [
   48.1732536,
   16.3834964,
+  "street",
+  "photon"
+ ],
+ "Pulverturmgasse 11, 1090, Wien": [
+  48.228927,
+  16.352354,
   "street",
   "photon"
  ],
@@ -6368,6 +6392,12 @@
  "Rathausplatz 25, 3400, Klosterneuburg": [
   48.3049398,
   16.3263699,
+  "street",
+  "photon"
+ ],
+ "Rathausplatz 3, 3160, Traisen": [
+  48.0415587,
+  15.6104305,
   "street",
   "photon"
  ],
@@ -8141,6 +8171,12 @@
   "street",
   "photon"
  ],
+ "Wachaustraße 45, 3385, Prinzersdorf": [
+  48.2056136,
+  15.508865,
+  "street",
+  "photon"
+ ],
  "Wagramerstr 246, 1220, Wien": [
   48.2256716,
   16.5076039,
@@ -8624,6 +8660,12 @@
  "Zeughausgasse 1, 6020, Innsbruck": [
   47.2707578,
   11.4071156,
+  "street",
+  "photon"
+ ],
+ "Zieglergasse 33, 1070, Wien": [
+  48.20111,
+  16.3448447,
   "street",
   "photon"
  ],

@@ -905,6 +905,12 @@
   "place",
   "photon"
  ],
+ "Bauern 67, 6844, Altach": [
+  47.3593445,
+  9.6649161,
+  "street",
+  "photon"
+ ],
  "Bauernmarkthalle, Volksfestplatz, 4910, Ried im Innkreis": [
   48.2097407,
   13.4776113,
@@ -2405,6 +2411,12 @@
   "street",
   "photon"
  ],
+ "Goethestraße 7, 4614, Marchtrenk": [
+  48.1948004,
+  14.1111552,
+  "street",
+  "photon"
+ ],
  "Goldschlagstraße 99, 1150, Wien": [
   48.1939585,
   16.317849,
@@ -3314,6 +3326,12 @@
  "Holeyplatz 1, 1100, Wien": [
   48.1556863,
   16.3765743,
+  "street",
+  "photon"
+ ],
+ "Hollandstraße 9, 1020, Wien": [
+  48.2160165,
+  16.376781,
   "street",
   "photon"
  ],
@@ -4724,6 +4742,12 @@
  "Lindach 4, 4663, Laakirchen - Lindach": [
   48.0012813,
   13.8503679,
+  "street",
+  "photon"
+ ],
+ "Lindengasse 35, 1070 Wien, 1070, Wien": [
+  48.2001236,
+  16.3510204,
   "street",
   "photon"
  ],
@@ -6797,6 +6821,12 @@
   "street",
   "photon"
  ],
+ "Sankt Antoniusweg 19, 6921, Kennelbach": [
+  47.4815918,
+  9.7589672,
+  "street",
+  "photon"
+ ],
  "Sankt Corona am Schöpfl 126, 2572, Altenmarkt an der Triesting": [
   48.0674534,
   15.9274305,
@@ -7274,6 +7304,12 @@
  "Sollenauerstraße 2, 2602, Blumau / Neurißhof": [
   47.9239716,
   16.3039796,
+  "street",
+  "photon"
+ ],
+ "Sonnengarten 32, 6973, Höchst": [
+  47.4579312,
+  9.6451522,
   "street",
   "photon"
  ],
@@ -8417,6 +8453,12 @@
   "street",
   "photon"
  ],
+ "Wiedner Hauptstraße 69 … @ Hubsi, 1040, Wien / Vienna": [
+  48.1894329,
+  16.3659227,
+  "street",
+  "photon"
+ ],
  "Wiedner Hauptstraße 69 … @Hubsi, 1040, Wien / Vienna": [
   48.1894329,
   16.3659227,
@@ -8658,6 +8700,12 @@
   "photon"
  ],
  "Währinger Straße 95 1180 Wien Österreich Beim Kirche, 1180, Wien": [
+  48.2259067,
+  16.3444768,
+  "street",
+  "photon"
+ ],
+ "Währinger Straße 95, 1180, Wien": [
   48.2259067,
   16.3444768,
   "street",

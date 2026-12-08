@@ -275,6 +275,12 @@
   "street",
   "photon"
  ],
+ "Allerheiligen 54, 4320, Perg": [
+  48.3020642,
+  14.6483811,
+  "street",
+  "photon"
+ ],
  "Alser Straße 17, 1080, Wien": [
   48.2144266,
   16.3527903,
@@ -1322,6 +1328,12 @@
  "Bürgerspitalgasse 4 - 6, 1060, Wien": [
   48.1923645,
   16.342936,
+  "street",
+  "photon"
+ ],
+ "COOLTOURSZENE, Jakob - Hannibal - Straße 14, 6845, Hohenems": [
+  47.3647934,
+  9.6868025,
   "street",
   "photon"
  ],
@@ -6869,6 +6881,12 @@
   "street",
   "photon"
  ],
+ "Scherzweg 16, 9210, Pörtschach am Wörthersee": [
+  46.6367688,
+  14.1534769,
+  "street",
+  "nominatim"
+ ],
  "Schießstandstraße 1, 6200, Jenbach": [
   47.3889318,
   11.7732326,
@@ -8619,6 +8637,12 @@
   48.283225,
   14.5932428,
   "place",
+  "photon"
+ ],
+ "Windmühlgasse 26, 1060, Wien": [
+  48.1985383,
+  16.3556793,
+  "street",
   "photon"
  ],
  "Windmühlgasse 26, EGA Frauen im Zentrum, 1060, Wien": [

@@ -107,6 +107,12 @@
   "street",
   "photon"
  ],
+ "AKH Wien Eingangshalle, 1090, Wien": [
+  48.2200439,
+  16.3479119,
+  "street",
+  "photon"
+ ],
  "AM BACH 60 und HAUPTSTRASSE 115, 2244, SPANNBERG": [
   48.4638705,
   16.7435611,
@@ -344,6 +350,12 @@
  "Altenreuteweg 17, 6800, Feldkirch Nofels": [
   47.2570422,
   9.5730029,
+  "street",
+  "photon"
+ ],
+ "Altes Hallenbad Feldkirch , Reichenfeldgasse 10, 6800, Feldkirch": [
+  47.2345317,
+  9.594426,
   "street",
   "photon"
  ],
@@ -1414,6 +1426,12 @@
   null,
   "unresolved",
   "none"
+ ],
+ "Designhalle Graz, Lazarettgürtel 62, 8020, Graz": [
+  47.0722141,
+  15.4171809,
+  "street",
+  "photon"
  ],
  "Designhalle, Lazarettgürtel 62, 8020, Graz": [
   47.0722122,
@@ -5207,6 +5225,12 @@
   "street",
   "photon"
  ],
+ "Messe Salzburg , Am Messezentrum 1, 5020, Salzburg": [
+  47.8253461,
+  13.0279382,
+  "street",
+  "photon"
+ ],
  "Messefoyer der Kärnter Messen, St. Ruprechterstraße, 9020, Klagenfurt am Wörthersee": [
   46.6125311,
   14.3084803,
@@ -7349,6 +7373,18 @@
   "street",
   "photon"
  ],
+ "Sparkassensaal, Neunkirchner Str. 17, 2700, Wiener Neustadt": [
+  47.8110252,
+  16.2440098,
+  "street",
+  "photon"
+ ],
+ "Spengergasse 24 / 2, 1050, Wien": [
+  48.1864526,
+  16.3558256,
+  "street",
+  "photon"
+ ],
  "Spengergasse 24 im Erdgeschoß, 1050, Wien": [
   48.1864526,
   16.3558256,
@@ -7841,6 +7877,12 @@
   "street",
   "photon"
  ],
+ "The Social Hub Wien, Nordbahnstraße 47, 1020, Wien": [
+  48.2229701,
+  16.389892,
+  "street",
+  "photon"
+ ],
  "Theißplatz 1, 2344, Maria Enzersdorf": [
   48.0951843,
   16.3056219,
@@ -7862,6 +7904,18 @@
  "Theodor Körner Straße 2, 2525, Guenselsdorf": [
   47.9437923,
   16.2546662,
+  "street",
+  "photon"
+ ],
+ "TipsArena Linz , Ziegeleistraße 76, 4020, Linz": [
+  48.2926788,
+  14.275648,
+  "street",
+  "photon"
+ ],
+ "TipsArena Linz, Ziegeleistraße 76, 4020, Linz": [
+  48.2926788,
+  14.275648,
   "street",
   "photon"
  ],
@@ -8486,6 +8540,12 @@
  "Wiedner Hauptstraße 69 … @hubsi, 1040, Wien / Vienna": [
   48.1894329,
   16.3659227,
+  "street",
+  "photon"
+ ],
+ "Wien, 1150, Wien": [
+  48.1965445,
+  16.3362817,
   "street",
   "photon"
  ],

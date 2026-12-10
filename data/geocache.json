@@ -1001,6 +1001,12 @@
   "street",
   "photon"
  ],
+ "Berggasse 17, 6811, Göfis": [
+  47.227225,
+  9.6362339,
+  "street",
+  "photon"
+ ],
  "Bergmann - Platz 2, 3252, Petzenkirchen": [
   48.1437727,
   15.152922,
@@ -1580,6 +1586,12 @@
  "Dr. Ludwig - Straße, 2103, Langenzersdorf": [
   48.3046066,
   16.3673126,
+  "street",
+  "photon"
+ ],
+ "Dr. Max - Jung - Straße 26, 2751, Matzendorf": [
+  47.8890893,
+  16.2227301,
   "street",
   "photon"
  ],
@@ -6233,6 +6245,12 @@
   "street",
   "photon"
  ],
+ "Pilgramgasse 3, Neben Cafe Junkie, 1050, Wien": [
+  48.1917679,
+  16.3569281,
+  "street",
+  "photon"
+ ],
  "Pischelsdorf 530, 8212, Pischelsdorf": [
   47.1718961,
   15.7989431,
@@ -6309,6 +6327,12 @@
   48.222058,
   16.3632586,
   "street",
+  "photon"
+ ],
+ "Preinsbacherstraße 21, 3300, Amstetten": [
+  48.124092,
+  14.8748915,
+  "place",
   "photon"
  ],
  "Pressbaumerstraße 5, 3443, Sieghartskirchen": [
@@ -8405,6 +8429,12 @@
   "street",
   "photon"
  ],
+ "Waltersdorfer Straße 40, 2500, Baden / NÖ": [
+  47.9986557,
+  16.2551703,
+  "street",
+  "photon"
+ ],
  "Weblingergürtel 25, 8054, Graz": [
   47.0337784,
   15.4180402,
@@ -8438,6 +8468,12 @@
  "Weinberggasse 17, 1190, Wien": [
   48.2430773,
   16.3383763,
+  "street",
+  "photon"
+ ],
+ "Weintraubengasse 22 / 11, 1020, Wien": [
+  48.2171327,
+  16.3871385,
   "street",
   "photon"
  ],

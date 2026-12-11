@@ -1013,6 +1013,12 @@
   "street",
   "photon"
  ],
+ "Bergsteiggasse 34, 1170, Wien": [
+  48.2182323,
+  16.3355958,
+  "street",
+  "photon"
+ ],
  "Bergsteiggasse, 1170, Wien": [
   48.2176656,
   16.3351387,
@@ -7403,6 +7409,12 @@
   "street",
   "photon"
  ],
+ "Speisinger Straße 256, 1230, Wien": [
+  48.1521126,
+  16.2694245,
+  "street",
+  "photon"
+ ],
  "Spengergasse 24 / 2, 1050, Wien": [
   48.1864526,
   16.3558256,
@@ -7598,6 +7610,12 @@
  "Stadionstr. 1, 6020, Innsbruck": [
   47.2562965,
   11.4121539,
+  "street",
+  "photon"
+ ],
+ "Stadionstr. 1, TIVOLI STADION, 6020, Innsbruck": [
+  47.2552482,
+  11.4100205,
   "street",
   "photon"
  ],
@@ -8318,6 +8336,12 @@
  "Vöslauerstraße 27, 2500, Baden bei Wien": [
   47.9989745,
   16.2237114,
+  "street",
+  "photon"
+ ],
+ "Waagner - Biro - Straße 120, 8020, Graz": [
+  47.0818011,
+  15.4118245,
   "street",
   "photon"
  ],

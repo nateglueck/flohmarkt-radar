@@ -95,6 +95,12 @@
   "place",
   "photon"
  ],
+ "9. Bez. Frankg., Bitte vorher telef. melden, 1090, Wien": [
+  48.2154934,
+  16.3555449,
+  "street",
+  "photon"
+ ],
  "A. Baumgartnerstr. 44 / A5 / 3Stock, 1230, Wien": [
   48.1512306,
   16.312205,
@@ -1026,6 +1032,12 @@
   "photon"
  ],
  "Bergstraße 31C, 8890, Flums / Schweiz": [
+  null,
+  null,
+  "unresolved",
+  "none"
+ ],
+ "Bergstraße 31b, 7320, Sargans / Schweiz": [
   null,
   null,
   "unresolved",
@@ -4829,6 +4841,12 @@
   "place",
   "photon"
  ],
+ "Linzer Straße 2, 4800, Attnang - Puchheim": [
+  48.0191491,
+  13.7216189,
+  "street",
+  "photon"
+ ],
  "Linzerstr. 2, 3003, Gablitz": [
   48.2265669,
   16.1518539,
@@ -7302,6 +7320,12 @@
   "photon"
  ],
  "Siebenbrunnenfeldg 24, 1050, Wien": [
+  48.1818347,
+  16.3526541,
+  "street",
+  "photon"
+ ],
+ "Siebenbrunnenfeldgasse 24, 1050, Wien": [
   48.1818347,
   16.3526541,
   "street",

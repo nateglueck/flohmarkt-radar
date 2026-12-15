@@ -1085,6 +1085,12 @@
   "street",
   "photon"
  ],
+ "Bildgasse. 18 Tor 1, 6850, Dornbirn": [
+  47.412694,
+  9.7311434,
+  "street",
+  "photon"
+ ],
  "Bildgasse. 18 Tor1, 6850, Dornbirn": [
   47.4130145,
   9.7320194,
@@ -3725,6 +3731,12 @@
   "street",
   "photon"
  ],
+ "Johan Strauss Gasse 6, 2230, Gänserndorf": [
+  48.3427842,
+  16.7190338,
+  "street",
+  "photon"
+ ],
  "Johann - Josef - Krätzergasse 9, 1230, Wien": [
   48.1483115,
   16.2968347,
@@ -5550,6 +5562,12 @@
   "photon"
  ],
  "Münchner Bundesstraße 116, 5020, Salzburg": [
+  47.830204,
+  13.0048114,
+  "street",
+  "photon"
+ ],
+ "Münchner Bundesstraße 116, 5020, Salzburg Münchner Bundesstraße 116": [
   47.830204,
   13.0048114,
   "street",
@@ -7670,6 +7688,12 @@
  "Stadthalle Eggenburg; Kühnringerstraße 1, 3730, Eggenburg": [
   48.6404254,
   15.8120379,
+  "street",
+  "photon"
+ ],
+ "Stadthalle Enns, Hafnerstraße 4, 4470, Enns": [
+  48.2173018,
+  14.4778167,
   "street",
   "photon"
  ],

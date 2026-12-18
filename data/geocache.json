@@ -2207,6 +2207,12 @@
   "street",
   "photon"
  ],
+ "Gaisbühel, 6719, Bludesch": [
+  47.1979898,
+  9.7157543,
+  "place",
+  "photon"
+ ],
  "Garagenpark - Edisongasse 3, 2130, Mistelbach": [
   48.5623705,
   16.5780851,
@@ -3256,6 +3262,12 @@
   null,
   "unresolved",
   "none"
+ ],
+ "Hietzinger Hauptstraße 22, Ekazent Hietzing, 1130, Wien": [
+  48.1869631,
+  16.3005282,
+  "street",
+  "photon"
  ],
  "Himbeerstraße 3, 3032, Eichgraben": [
   48.1600251,
@@ -4940,6 +4952,12 @@
  "Lugner City Gablenzgasse 11, 1150, Wien": [
   48.2035697,
   16.3348545,
+  "street",
+  "photon"
+ ],
+ "Lugner City, 1150, Wien": [
+  48.203593,
+  16.3348522,
   "street",
   "photon"
  ],
@@ -6821,6 +6839,12 @@
   "street",
   "photon"
  ],
+ "Römerhalle - Holzgasse 6, 3424, Zeiselmauer": [
+  48.3277405,
+  16.1721973,
+  "street",
+  "photon"
+ ],
  "SCS - Straße, 2334 Vösendorf Ikea, 2334, Vösendorf SCS": [
   48.1117482,
   16.3151603,
@@ -7478,6 +7502,12 @@
  "Spengergasse 24, 1050, Wien": [
   48.1864526,
   16.3558256,
+  "street",
+  "photon"
+ ],
+ "Spiegelgasse 15, 1010, Wien": [
+  48.2067588,
+  16.3699065,
   "street",
   "photon"
  ],

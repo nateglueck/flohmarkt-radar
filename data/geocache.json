@@ -1823,6 +1823,12 @@
   "place",
   "photon"
  ],
+ "Endergasse 13, 3104, St. Pölten Harland": [
+  48.161408,
+  15.6343701,
+  "street",
+  "photon"
+ ],
  "Endresstraße 113, 1230, Wien": [
   48.1500889,
   16.2698092,
@@ -5738,6 +5744,12 @@
  "Niederweiding 8, 4722, Peuerbach": [
   48.3252851,
   13.7808894,
+  "street",
+  "photon"
+ ],
+ "Nikolsdorfergasse 3 - 5, 1050, Wien": [
+  48.1813732,
+  16.3596221,
   "street",
   "photon"
  ],

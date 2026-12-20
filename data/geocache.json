@@ -419,6 +419,12 @@
   "street",
   "photon"
  ],
+ "Am Römerwall 15, 4600, Wels": [
+  48.1647093,
+  14.0240502,
+  "street",
+  "photon"
+ ],
  "Am Schöpfwerk 31 / 3 / R1, 1120, Wien": [
   48.1606963,
   16.3257515,
@@ -7181,6 +7187,12 @@
   "street",
   "photon"
  ],
+ "Schulgasse 43, 1180, Wien": [
+  48.2250865,
+  16.3413573,
+  "street",
+  "photon"
+ ],
  "Schulgasse 6, 3033, Altlengbach": [
   48.1526778,
   15.9298211,
@@ -7562,6 +7574,12 @@
  "Spitzenfabrikstraße 2, 3100, ST. Pölten / Viehofen": [
   48.2319662,
   15.6477856,
+  "street",
+  "photon"
+ ],
+ "Spitzgasse 28, 5270, Mauerkirchen": [
+  48.194882,
+  13.133375,
   "street",
   "photon"
  ],

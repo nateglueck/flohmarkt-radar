@@ -5045,6 +5045,12 @@
   "street",
   "photon"
  ],
+ "Margaretenstraße 85, 1050, Wien": [
+  48.1906577,
+  16.357554,
+  "street",
+  "photon"
+ ],
  "Maria - Gailer - Straße 39, 9500, Villach": [
   46.6060532,
   13.8665867,
@@ -7841,6 +7847,12 @@
   "street",
   "photon"
  ],
+ "Steubach 33, 3153, Eschenau": [
+  48.0620038,
+  15.5890412,
+  "street",
+  "photon"
+ ],
  "Steyrergasse 113, 8010, Graz": [
   47.0599865,
   15.4415335,
@@ -8283,6 +8295,12 @@
   48.0078677,
   16.2393974,
   "street",
+  "photon"
+ ],
+ "Vanillas Wien, Wallensteinplatz, 1200, Wien": [
+  48.2296282,
+  16.3712891,
+  "place",
   "photon"
  ],
  "Veranstalltungssaal, Redlham 2, 4846, Redlham": [

@@ -641,6 +641,12 @@
   "place",
   "photon"
  ],
+ "Atterseestraße 63, 4860, Lenzing": [
+  47.9748979,
+  13.6101993,
+  "street",
+  "photon"
+ ],
  "Atzbacher Str. 20, 4690, Oberndorf": [
   48.0559655,
   13.7655979,
@@ -7308,6 +7314,12 @@
   "photon"
  ],
  "Schönbrunner Schlossstraße 17, 1130 Wien, 1130, Wien": [
+  48.1866892,
+  16.3121089,
+  "street",
+  "photon"
+ ],
+ "Schönbrunner Schlossstraße 17, 1130, Wien, Schönbrunn": [
   48.1866892,
   16.3121089,
   "street",

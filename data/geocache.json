@@ -755,6 +755,12 @@
   "street",
   "photon"
  ],
+ "BRUCKNERSTRASSE 36, 4910, RIED IM INNKREIS": [
+  48.2124552,
+  13.4822318,
+  "place",
+  "photon"
+ ],
  "Bach 127, 6941, Langenegg": [
   47.468545,
   9.896945,
@@ -1364,6 +1370,18 @@
  "Burgweg 6, Flohmarkt Antik Garaje Konteyner, 6824, Schlins": [
   47.2048483,
   9.7040632,
+  "street",
+  "photon"
+ ],
+ "Burgweg6, 6824, Schlins": [
+  47.2049457,
+  9.6978746,
+  "place",
+  "photon"
+ ],
+ "Böcklinstraße 90, 1020, Wien": [
+  48.2036078,
+  16.4016881,
   "street",
   "photon"
  ],
@@ -2534,6 +2552,12 @@
  "Gottfried Koller Straße 2, 4400, Steyr": [
   48.0461264,
   14.4227272,
+  "street",
+  "photon"
+ ],
+ "Gramastettnerstraße 1, 4111, Walding": [
+  48.3507316,
+  14.1596825,
   "street",
   "photon"
  ],
@@ -4103,6 +4127,12 @@
   "street",
   "photon"
  ],
+ "Kinoplatz 1, 8501, Lieboch": [
+  46.9572717,
+  15.3472678,
+  "street",
+  "photon"
+ ],
  "Kinoplatz 1, Diesel KINO, 8501, Lieboch": [
   46.9568516,
   15.3475336,
@@ -4907,6 +4937,12 @@
   "street",
   "photon"
  ],
+ "Linzerstraße 18, 4713, Gallspach": [
+  48.2077165,
+  13.8152334,
+  "street",
+  "photon"
+ ],
  "Linzerstraße 2, 4493, Wolfern": [
   48.0824828,
   14.3773278,
@@ -5369,6 +5405,12 @@
   "street",
   "photon"
  ],
+ "Messenbachgasse, 1, 4770, Andorf": [
+  48.3722498,
+  13.5663275,
+  "street",
+  "photon"
+ ],
  "Messeplatz 1 Messehalle 19 Rotaxhalle, 4600, Wels": [
   48.1518071,
   14.0187612,
@@ -5498,6 +5540,12 @@
  "Moorgasse 4, 3434, Tulbing": [
   48.288508,
   16.1216217,
+  "street",
+  "photon"
+ ],
+ "Moos 14, 4710, Grieskirchen": [
+  48.2323633,
+  13.8241156,
   "street",
   "photon"
  ],
@@ -5706,6 +5754,12 @@
   "photon"
  ],
  "Neugasse 111 Diesel Kino, 8200, Gleisdorf": [
+  47.0973117,
+  15.7171757,
+  "street",
+  "photon"
+ ],
+ "Neugasse 111, Diesel Kino, 8200, Gleisdorf": [
   47.0973117,
   15.7171757,
   "street",

@@ -5759,6 +5759,12 @@
   "street",
   "photon"
  ],
+ "Neugasse 111, 8200, Gleisdorf": [
+  47.097499,
+  15.716052,
+  "street",
+  "photon"
+ ],
  "Neugasse 111, Diesel Kino, 8200, Gleisdorf": [
   47.0973117,
   15.7171757,
@@ -7946,6 +7952,12 @@
  "Stiglingen 35, 6850, Dornbirn": [
   47.4326416,
   9.7457526,
+  "street",
+  "photon"
+ ],
+ "Stiglingen 35, Sportplatz, 6850, Dornbirn": [
+  47.4324206,
+  9.7461122,
   "street",
   "photon"
  ],

@@ -2531,6 +2531,12 @@
   "street",
   "photon"
  ],
+ "Goethestr. 7, FULL HAUS, 4614, Marchtrenk": [
+  48.1948004,
+  14.1111552,
+  "street",
+  "nominatim"
+ ],
  "Goethestraße 7, 4614, Marchtrenk": [
   48.1948004,
   14.1111552,
@@ -3250,6 +3256,12 @@
   16.3192193,
   "place",
   "photon"
+ ],
+ "Hermann - Gmeiner - Straße 29, Kido Shop, 5201, Seekirchen am Wallersee": [
+  47.9006828,
+  13.1239746,
+  "street",
+  "nominatim"
  ],
  "Hernalser Hauptstraße 53, 1170, Wien": [
   48.2174342,
@@ -6503,6 +6515,12 @@
   "street",
   "photon"
  ],
+ "Pretrobruck 2, 3925, Arbesbach": [
+  48.489357,
+  15.0181653,
+  "street",
+  "nominatim"
+ ],
  "Prinz - Eugen - Straße 22, Cineplexx, 4020, Linz": [
   48.3012063,
   14.3214776,
@@ -6674,6 +6692,12 @@
  "Rathausplatz, 3130, Herzogenburg": [
   48.2847583,
   15.6954763,
+  "place",
+  "photon"
+ ],
+ "Rathausplatz, 4810, Gmunden": [
+  47.918103,
+  13.7999125,
   "place",
   "photon"
  ],
@@ -7155,6 +7179,12 @@
   47.8564953,
   13.3513569,
   "street",
+  "photon"
+ ],
+ "Schlosspark Kammer, 4861, Schörfling / Kammer Attersee": [
+  47.9465842,
+  13.5925675,
+  "place",
   "photon"
  ],
  "Schlossplatz 11, 2651, Reichenau an der Rax": [

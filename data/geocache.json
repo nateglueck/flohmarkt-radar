@@ -53,6 +53,12 @@
   "street",
   "photon"
  ],
+ "3485 Donaudorf 23, 3485, DONAUDORF": [
+  48.3992126,
+  15.7245803,
+  "street",
+  "photon"
+ ],
  "3500 Egelsee, Ziegelofengasse 4, 3500, Egelsee, Krems an der Donau": [
   48.4191354,
   15.5614483,
@@ -1937,6 +1943,12 @@
   "street",
   "photon"
  ],
+ "Europark Piazza, Europastraße 1, 5020, Salzburg": [
+  47.8156109,
+  13.0070754,
+  "street",
+  "photon"
+ ],
  "Europastraße 11, Ehem. Leiner, 3442, Asparn / Langenrohr": [
   48.3198405,
   16.0203404,
@@ -2162,6 +2174,12 @@
  "Freie Waldorfschule, Baumbachstraße 11, 4020, Linz": [
   48.3006679,
   14.2846512,
+  "street",
+  "photon"
+ ],
+ "Freistädterstraße 59 / 1 / 4, 4040, Urfahr": [
+  48.3189211,
+  14.2863613,
   "street",
   "photon"
  ],
@@ -4314,6 +4332,12 @@
   "photon"
  ],
  "Kirchenstraße 34, 5020, Salzburg": [
+  47.8246245,
+  13.0492082,
+  "street",
+  "photon"
+ ],
+ "Kirchenstraße 34, Abz - Zentrum Itzling, 5020, Salzburg": [
   47.8246245,
   13.0492082,
   "street",

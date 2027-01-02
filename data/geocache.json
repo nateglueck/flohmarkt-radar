@@ -2105,6 +2105,12 @@
   "street",
   "photon"
  ],
+ "Flugplatz Straße 8, ESV Stockhalle, 4600, Wels": [
+  48.1739742,
+  14.0430401,
+  "street",
+  "photon"
+ ],
  "Flurgasse 12, 2514, Traiskirchen / Wienersdorf": [
   48.0049046,
   16.2866827,
@@ -5525,6 +5531,12 @@
   "street",
   "photon"
  ],
+ "Mittertreffling Kirchenplatz 1, 4209, Engerwitzdorf": [
+  48.3380855,
+  14.3655573,
+  "street",
+  "photon"
+ ],
  "Mitterweg 2, 4550, Kremsmünster Österreich": [
   48.0504104,
   14.1336732,
@@ -8195,6 +8207,12 @@
   "street",
   "photon"
  ],
+ "Thayapark 37, 2136, Laa an der Thaya": [
+  48.7113544,
+  16.3720486,
+  "street",
+  "photon"
+ ],
  "The Social Hub Wien, Nordbahnstraße 47, 1020, Wien": [
   48.2229701,
   16.389892,
@@ -8300,6 +8318,12 @@
  "Töllergasse 11, 1210, Wien": [
   48.2604411,
   16.4212781,
+  "street",
+  "photon"
+ ],
+ "Türkenstraße 5a, 4061, Langholzfeld": [
+  48.2451348,
+  14.2415452,
   "street",
   "photon"
  ],
